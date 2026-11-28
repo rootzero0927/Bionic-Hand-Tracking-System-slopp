@@ -4,6 +4,9 @@ A ready-to-code Windows C++17/OpenCV project. The first milestone is deliberatel
 simple and testable: open a webcam, display live video, and provide a clean place
 to add 21-point hand-landmark detection later.
 
+
+media pipe 1.2.3 is also implemented to the production of this bionic arm!
+
 ## What is already wired
 
 - OpenCV webcam capture with useful camera errors
